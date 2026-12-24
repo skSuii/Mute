@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bewagtg6110tm"
+
+[deps]
+
+files=["res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.input.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.output.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.ulperrortol.translation"]
+
+source_file="res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.csv"
+dest_files=["res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.input.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.output.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-log2.ulperrortol.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

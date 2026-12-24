@@ -1,0 +1,60 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2050
+
+[启动页] cache_dir=C:/Program Files/Mute/_selftest fallback=false content_preload=res://场景/内容/试玩场.tscn
+[selftest] ready: size=(1280.0, 853.0) mode=3 win=(2160, 1440) cam=5.331 intro_done=true tv=true screen_tex=true glow=true screen_tex_size=(512.0, 384.0)
+[selftest] cache: dir=C:/Program Files/Mute/_selftest fallback=false frames_waited=14 loaded=true from_cache=false cache_written=true cache_file=true meta_fresh=true
+[selftest] legacy: 菜单=false 标题区=false 角色容器=false 界面/章节层=false
+[selftest] settings btn pos=(1116.0, 28.0) size=(128.0, 48.0) text=设置 visible=true
+[selftest] tv segs=["title", "static", "news", "static", "weather", "static", "ad", "static", "anime", "static", "music", "static", "docu", "static", "cook", "static", "sport", "static", "shop", "static", "bars", "static"] cycle=37.64s
+[selftest] tv new segs: truetruetruetruetrue
+[selftest] tv loop: t=0 → title | cycle-0.04 → static | 0.04 → title
+[selftest] tv force news@1.2 → news t=1.2 glow title=(1.0, 0.8157, 0.8667, 1.0) news=(0.7255, 0.7843, 1.0, 1.0)
+[selftest] tv extra states: glitch=glitch glow=(0.9373, 0.902, 1.0, 1.0) | black=black glow=(0.0784, 0.0627, 0.1098, 1.0)
+[selftest] hint cycle: wait→false show→true hold→true after→false again→true  (first=1.0s show=2.8s gap=4.2s)
+[selftest] interact hits: screen=tv_screen knob_l=tv_knob_l knob_r=tv_knob_r power=tv_power antenna=tv_antenna milk=milk pot=pot drawer2=drawer_2
+[selftest] tv switch: title → news (CH 01 未刊新闻 静态=true) → 上一台 title → 屏幕 news → 下一台 weather (CH 02 天气预报) 旋钮动=true
+[selftest] tv power: true → false (state=black, hover=打开电视) → true (boot) → 待机点屏幕 → true (boot)
+[selftest] tv picture: 0 → 1 (暖光) → 2 (冷调) → 0 (标准) 旋钮动=true
+[selftest] props: milk↑0.46 mug↑0.19 paper↑0.26 cup↑0.32 book↑0.07 pencil↑0.28 flower×2.16 drawer→0.72 antennaΔ0.25 signal=true callouts=8 particles=119
+[selftest] interact reset: true  callouts=0
+[selftest] input route: hover_at_check=milk hover_ok=true click_milk↑=0.46 not_started=true
+[selftest] v4 tv channels(11): ["未刊新闻", "天气预报", "广告时间", "动画剧场", "未刊音乐", "山海纪行", "深夜食堂", "校园体育", "电视购物", "信号测试", "未刊电视"]
+[selftest] v4 drawer: hit=drawer_2 slide=0.82 tilt=16.0 meshes=23 focus=(0.0, -0.58, 0.5) zoom=0.49 hover=抽屉 · 开着 both=true d1_slide=0.82 focus_left=-0.5 d2_stays=true focus_closed=true back=true
+[selftest] v4 drag: press=true ring=true still=true picked=true lift=0.15 ring_gone=true moved=1.09 new_home=(3.4675, 0.026, 1.36) dropped=true at_home=true saved=[3.467, 1.36] tap_ok=true
+[selftest] v4 trash: hit=trash_bin hidden0=5 targets=true vis=5 paper1_hit=true cap_hit=true eraser_hit=true er_what0=trash_eraser paper=true anim=1.0 ball_hidden=true can_interact=false closed=true ball_back=true cap_gone=true/true gather=true
+[selftest] v4 weather: hit=window kinds=13 seasons=4 glass=true/true w0=spring_sun e0=0.44 panel=true/true btns=13 fit=true pick=summer_typhoon e1=0.14 btn=true note=此刻窗外：夏 · 刮台风 saved=summer_typhoon rand=autumn_wind/true snow=winter_snow e2=0.36 light=true esc=true can=true back=spring_sun/spring_sun
+[selftest] v4 section 4c: PASS
+[selftest] enter1: glitch=true black=true push=true ms=2198 frames=124 curve_dev=0.192 curve_err=0.0 cam_moved=8.73 cam_end=1.24 push_size=1.24 in_chapter=true content=true starting=false fade=0.0 title_hidden=true player=true cam3d=true cam_current=true no_hud=true pause_hidden=true floor_removed=true air_walls=4 count=1.0 progress_file=true
+[selftest] lantern: attached=true bone=hand.R upright=true height=1.33 hand_fwd=0.55 parts=13 light=true light_local_y=-0.26 head_lamp=true
+[selftest] move: dz=-1.52 dx=0.0 cam_follow=1.52 cam_dist=5.13 face=(0.0,-1.0) anim=NPC_Idle/NPC_Walk/NPC_Run/NPC_Idle sp_run=5.4 right_dx=0.79 jump_max=1.14 on_floor=true
+[selftest] esc menu: open=true layer=true in_chapter=true frozen=true mouse=0 focus=继续按钮 note=进度已自动保存 · 22:38:21 save_file=true saved_pos=true moved_in_menu=0.0
+[selftest] pause buttons: settings_present=true settings_text=设置 old_back_gone=true
+[selftest] esc resume: open=false layer=false frozen=false mouse=2
+[selftest] exit dialog: open=true options=返回登录界面 / 退出到桌面 / 取消 cancel_back=true back btn=返回登录界面
+[selftest] back: in_chapter=false starting=false content=false cam_size=5.331 cam_back=true tv=boot title_back=true fade=0.0 mouse=0 count=1.0 save_file=true
+[selftest] enter2: content=true count=2.0 first_seen=2026-12-22 22:38:18 title_hidden=true saved_pos=(0.953333, 0.00087, -5.153332) restored_err=0.0
+[selftest] esc menu2: open=true in_chapter=true layer=true frozen=true mouse=0 duck_field=true
+[selftest] occlusion detail: behind_f=1.0 open_f=0.0 partial=true edge_f=0.8 ramp=0.076→1.0 dry_gain=0.0 wet_gain=1.0 dry_db=-84.0 wet_db=-13.0 ramp_ok=true fade_ok=true
+[selftest] sound 3d: pool3d=16 air=6/6 lantern=true follow_d=0.0 exclude=1 rays=5 occ_probe=true open_probe=true partial_probe=true voice_route=true soft=true occluded_now=2
+[selftest] esc settings page: open=true focus=全屏按钮 fs=全屏：开 res_count=4 res2=1920 × 1080 note=当前全屏 · 按屏幕分辨率显示；切回窗口时使用所选分辨率 fs_off=true res_note=当前窗口 1600 × 900 · 更改分辨率即时生效 fs_on=true audio_seq=60%,25%,关,90%,60% | 80%,37%,关,55%,80% | 100%,关,30%,77%,100% | 70%,50%,关,65%,70% | 80%,60%,关,45%,80% mute_ok=true page_full=true page_size=(1280.0, 853.0)
+[selftest] esc settings back: menu=true page_hidden=true main=true
+[selftest] resume btn: open=false layer=false in_chapter=true frozen=false mouse=2 unduck=true
+[selftest] esc back: in_chapter=false starting=false content=false title_back=true mouse=0
+[selftest] settings open: modal=true mode=3 panel=(0.0, 67.0)(1280.0, 720.0) fs_btn=全屏：开 res_count=4 res=1280 × 720 hint_btn=提示条：开 init_btn=初始化游戏 focus=全屏按钮 hint.visible=false cache_note=进度、存档与内容缓存：C:\Program Files\Mute\_selftest
+[selftest] volume sliders: labels=42%/51%/65%/53%/47% bus_db=-7.54/-5.85/-3.74/-5.51/-6.56 vals=0.42/0.51/0.65/0.53/0.47 full=true ok=true
+[selftest] stage 3d: active=true pool=12 tv_static=true tv_sfx=true fx=true ui=true tv_pos_d=0.0 tv_bus=电视底噪 last_bus=界面 ui_front_d=0.0
+[selftest] fullscreen off: mode=0 size=(1280, 720) btn=全屏：关 note=当前窗口 1280 × 720 · 更改分辨率即时生效 root=(1280.0, 720.0)
+[selftest] resolution 1920×1080: size=(1920, 1080) pref_idx=2 note=当前窗口 1920 × 1080 · 更改分辨率即时生效
+[selftest] fullscreen on: mode=3 btn=全屏：开 root=(1280.0, 853.0) cam=5.331 note=当前全屏 · 按屏幕分辨率显示；切回窗口时使用所选分辨率
+[selftest] esc close: modal=false focus=设置按钮
+[selftest] restore window: mode=0 size=(1280, 720) root=(1280.0, 720.0)
+[selftest] restore fullscreen: mode=3 btn=全屏：开 root=(1280.0, 853.0) cam=5.331
+[selftest] hint toggle: off→true on→true btn=提示条：开
+[selftest] init: armed="再按一次确认" progress_kept=true cache_kept=true save_kept=true done="已初始化" progress_gone=true cache_gone=true save_gone=true entries={  } restored="初始化游戏"
+[selftest] enter after init: content=true player=true count=1 pos=(0.0, 0.0, 0.0) at_origin=true fade=0.0
+[selftest] cache rebuild after init: loaded=true from_cache=false written=true cache_file=true
+[selftest] sound: node=true loaded=37/5 missing=[] music=title playing=true vols=0.6/0.8/1.0/0.7/0.8 loaded_ok=true title_music=true title_count=4 field_count=3 tv_boot=18 ui(open/close/click/toggle/init)=[7, 11, 12, 11, 1] motion(walk/run/jump/land)=[2, 1, 1, 1] milk_ok=true steps3d_ok=true same_music=true vols_after=0.6/0.8/1.0/0.7/0.8 buses=true occ_bus=true stage=true step3d=["step_run_1", &"音效", &"音效·遮挡"]
+[selftest] modal buttons: 全屏：开 / 1280 × 720 / 提示条：开 / 初始化游戏 / 退出游戏 / 返回
+[selftest] sandbox cleaned: dir_exists=false
+[selftest] RESULT PASS

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cgm367yo07jjs"
+
+[deps]
+
+files=["res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.input.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.output.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.ulperrortol.translation"]
+
+source_file="res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.csv"
+dest_files=["res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.input.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.output.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-tanh.ulperrortol.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

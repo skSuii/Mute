@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bn2u0xvlu4cmt"
+
+[deps]
+
+files=["res://scripts/_pylib/numpy/random/tests/data/pcg64-testset-1. 0xdeadbeaf.translation"]
+
+source_file="res://scripts/_pylib/numpy/random/tests/data/pcg64-testset-1.csv"
+dest_files=["res://scripts/_pylib/numpy/random/tests/data/pcg64-testset-1. 0xdeadbeaf.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

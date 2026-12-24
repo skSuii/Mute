@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d1igbbtv10ifu"
+
+[deps]
+
+files=["res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.input.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.output.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.ulperrortol.translation"]
+
+source_file="res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.csv"
+dest_files=["res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.input.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.output.translation", "res://scripts/_pylib/numpy/_core/tests/data/umath-validation-set-arcsin.ulperrortol.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

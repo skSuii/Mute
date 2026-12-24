@@ -1,0 +1,5698 @@
+{
+  "note": "\u601d\u827a (protagonist) mesh face -> skin atlas region. \u8def\u4eba (NPC base) has no texture (uvgrid only).",
+  "unit_m_per_px": 0.05625,
+  "objects": {
+    "Head": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "face_front"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "head_back"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "head_side"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "head_side"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "head_top"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "head_bottom"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "hair_cap"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "hair_cap"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "head_top"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 5,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 5,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 5,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 5,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 5,
+        "face": "+z",
+        "region": "hair_cap"
+      },
+      {
+        "box": 5,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 6,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 6,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 6,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 6,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 6,
+        "face": "+z",
+        "region": "hair_cap"
+      },
+      {
+        "box": 6,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 7,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 7,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 7,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 7,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 7,
+        "face": "+z",
+        "region": "hair_cap"
+      },
+      {
+        "box": 7,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 8,
+        "face": "-y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 8,
+        "face": "+y",
+        "region": "hair_cap"
+      },
+      {
+        "box": 8,
+        "face": "-x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 8,
+        "face": "+x",
+        "region": "hair_cap"
+      },
+      {
+        "box": 8,
+        "face": "+z",
+        "region": "hair_cap"
+      },
+      {
+        "box": 8,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 9,
+        "face": "-y",
+        "region": "bangs"
+      },
+      {
+        "box": 9,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 9,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 9,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 9,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 9,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 10,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 10,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 10,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 10,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 10,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 10,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 11,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 11,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 11,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 11,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 11,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 11,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 12,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 12,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 12,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 12,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 12,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 12,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 13,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 13,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 13,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 13,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 13,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 13,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 14,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 14,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 14,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 14,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 14,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 14,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 15,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 15,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 15,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 15,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 15,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 15,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 16,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 16,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 16,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 16,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 16,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 16,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 17,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 17,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 17,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 17,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 17,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 17,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 18,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 18,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 18,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 18,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 18,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 18,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 19,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 19,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 19,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 19,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 19,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 19,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 20,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 20,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 20,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 20,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 20,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 20,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 21,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 21,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 21,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 21,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 21,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 21,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 22,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 22,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 22,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 22,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 22,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 22,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 23,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 23,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 23,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 23,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 23,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 23,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 24,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 24,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 24,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 24,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 24,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 24,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 25,
+        "face": "-y",
+        "region": "fringe_tip"
+      },
+      {
+        "box": 25,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 25,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 25,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 25,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 25,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 26,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 26,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 26,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 26,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 26,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 26,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 27,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 27,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 27,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 27,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 27,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 27,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 28,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 28,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 28,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 28,
+        "face": "+x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 28,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 28,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 29,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 29,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 29,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 29,
+        "face": "+x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 29,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 29,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 30,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 30,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 30,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 30,
+        "face": "+x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 30,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 30,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 31,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 31,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 31,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 31,
+        "face": "+x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 31,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 31,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 32,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 32,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 32,
+        "face": "-x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 32,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 32,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 32,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 33,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 33,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 33,
+        "face": "-x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 33,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 33,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 33,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 34,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 34,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 34,
+        "face": "-x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 34,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 34,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 34,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 35,
+        "face": "-y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 35,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 35,
+        "face": "-x",
+        "region": "hair_lock"
+      },
+      {
+        "box": 35,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 35,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 35,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 36,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 36,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 36,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 36,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 36,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 36,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 37,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 37,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 37,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 37,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 37,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 37,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 38,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 38,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 38,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 38,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 38,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 38,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 39,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 39,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 39,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 39,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 39,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 39,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 40,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 40,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 40,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 40,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 40,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 40,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 41,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 41,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 41,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 41,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 41,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 41,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 42,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 42,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 42,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 42,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 42,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 42,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 43,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 43,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 43,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 43,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 43,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 43,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 44,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 44,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 44,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 44,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 44,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 44,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 45,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 45,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 45,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 45,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 45,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 45,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 46,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 46,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 46,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 46,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 46,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 46,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 47,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 47,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 47,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 47,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 47,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 47,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 48,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 48,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 48,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 48,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 48,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 48,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 49,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 49,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 49,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 49,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 49,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 49,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 50,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 50,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 50,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 50,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 50,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 50,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 51,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 51,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 51,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 51,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 51,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 51,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 52,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 52,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 52,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 52,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 52,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 52,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 53,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 53,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 53,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 53,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 53,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 53,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 54,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 54,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 54,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 54,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 54,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 54,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 55,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 55,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 55,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 55,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 55,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 55,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 56,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 56,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 56,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 56,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 56,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 56,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 57,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 57,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 57,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 57,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 57,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 57,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 58,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 58,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 58,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 58,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 58,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 58,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 59,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 59,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 59,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 59,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 59,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 59,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 60,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 60,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 60,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 60,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 60,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 60,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 61,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 61,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 61,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 61,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 61,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 61,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 62,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 62,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 62,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 62,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 62,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 62,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 63,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 63,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 63,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 63,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 63,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 63,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 64,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 64,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 64,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 64,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 64,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 64,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 65,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 65,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 65,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 65,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 65,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 65,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 66,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 66,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 66,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 66,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 66,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 66,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 67,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 67,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 67,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 67,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 67,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 67,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 68,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 68,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 68,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 68,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 68,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 68,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 69,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 69,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 69,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 69,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 69,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 69,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 70,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 70,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 70,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 70,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 70,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 70,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 71,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 71,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 71,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 71,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 71,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 71,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 72,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 72,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 72,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 72,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 72,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 72,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 73,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 73,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 73,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 73,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 73,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 73,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 74,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 74,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 74,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 74,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 74,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 74,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 75,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 75,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 75,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 75,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 75,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 75,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 76,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 76,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 76,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 76,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 76,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 76,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 77,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 77,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 77,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 77,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 77,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 77,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 78,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 78,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 78,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 78,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 78,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 78,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 79,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 79,
+        "face": "+y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 79,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 79,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 79,
+        "face": "+z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 79,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 80,
+        "face": "-y",
+        "region": "ear_flat"
+      },
+      {
+        "box": 80,
+        "face": "+y",
+        "region": "ear_flat"
+      },
+      {
+        "box": 80,
+        "face": "-x",
+        "region": "ear_flat"
+      },
+      {
+        "box": 80,
+        "face": "+x",
+        "region": "ear_side"
+      },
+      {
+        "box": 80,
+        "face": "+z",
+        "region": "ear_flat"
+      },
+      {
+        "box": 80,
+        "face": "-z",
+        "region": "ear_flat"
+      },
+      {
+        "box": 81,
+        "face": "-y",
+        "region": "ear_flat"
+      },
+      {
+        "box": 81,
+        "face": "+y",
+        "region": "ear_flat"
+      },
+      {
+        "box": 81,
+        "face": "-x",
+        "region": "ear_side"
+      },
+      {
+        "box": 81,
+        "face": "+x",
+        "region": "ear_flat"
+      },
+      {
+        "box": 81,
+        "face": "+z",
+        "region": "ear_flat"
+      },
+      {
+        "box": 81,
+        "face": "-z",
+        "region": "ear_flat"
+      },
+      {
+        "box": 82,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 82,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 82,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 82,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 82,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 82,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 83,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 83,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 83,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 83,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 83,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 83,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 84,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 84,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 84,
+        "face": "-x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 84,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 84,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 84,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 85,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 85,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 85,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 85,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 85,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 85,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 86,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 86,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 86,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 86,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 86,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 86,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 87,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 87,
+        "face": "+y",
+        "region": "hair_slab"
+      },
+      {
+        "box": 87,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 87,
+        "face": "+x",
+        "region": "hair_slab"
+      },
+      {
+        "box": 87,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 87,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 88,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 88,
+        "face": "+y",
+        "region": "hair_long"
+      },
+      {
+        "box": 88,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 88,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 88,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 88,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 89,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 89,
+        "face": "+y",
+        "region": "hair_long"
+      },
+      {
+        "box": 89,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 89,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 89,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 89,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 90,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 90,
+        "face": "+y",
+        "region": "hair_long"
+      },
+      {
+        "box": 90,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 90,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 90,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 90,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 91,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 91,
+        "face": "+y",
+        "region": "hair_long"
+      },
+      {
+        "box": 91,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 91,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 91,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 91,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 92,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 92,
+        "face": "+y",
+        "region": "hair_long"
+      },
+      {
+        "box": 92,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 92,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 92,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 92,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 93,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 93,
+        "face": "+y",
+        "region": "hair_long"
+      },
+      {
+        "box": 93,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 93,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 93,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 93,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 94,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 94,
+        "face": "+y",
+        "region": "hair_back"
+      },
+      {
+        "box": 94,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 94,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 94,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 94,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 95,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 95,
+        "face": "+y",
+        "region": "hair_back"
+      },
+      {
+        "box": 95,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 95,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 95,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 95,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 96,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 96,
+        "face": "+y",
+        "region": "hair_back"
+      },
+      {
+        "box": 96,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 96,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 96,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 96,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 97,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 97,
+        "face": "+y",
+        "region": "hair_back"
+      },
+      {
+        "box": 97,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 97,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 97,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 97,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 98,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 98,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 98,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 98,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 98,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 98,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 99,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 99,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 99,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 99,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 99,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 99,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 100,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 100,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 100,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 100,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 100,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 100,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 101,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 101,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 101,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 101,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 101,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 101,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 102,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 102,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 102,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 102,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 102,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 102,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 103,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 103,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 103,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 103,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 103,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 103,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 104,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 104,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 104,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 104,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 104,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 104,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 105,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 105,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 105,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 105,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 105,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 105,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 106,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 106,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 106,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 106,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 106,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 106,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      },
+      {
+        "box": 107,
+        "face": "-y",
+        "region": "hair_flat"
+      },
+      {
+        "box": 107,
+        "face": "+y",
+        "region": "hair_lock"
+      },
+      {
+        "box": 107,
+        "face": "-x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 107,
+        "face": "+x",
+        "region": "hair_flat"
+      },
+      {
+        "box": 107,
+        "face": "+z",
+        "region": "hair_flat"
+      },
+      {
+        "box": 107,
+        "face": "-z",
+        "region": "hair_dark_flat"
+      }
+    ],
+    "Eyes": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "eye_open"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "eye_dark"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "eye_open"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "eye_dark"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "eye_glint"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "eye_dark"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "eye_glint"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "eye_dark"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "eye_dark"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "eye_dark"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "eye_dark"
+      }
+    ],
+    "Mouth": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "mouth_line"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "mouth_line"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "mouth_line"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "mouth_line"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "mouth_line"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "mouth_line"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "mouth_open"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "mouth_open"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "mouth_open"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "mouth_open"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "mouth_open"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "mouth_open"
+      }
+    ],
+    "HairBow": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "ribbon_knot"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "ribbon_knot"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "ribbon_knot"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "ribbon_knot"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "ribbon_knot"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "ribbon_knot"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "ribbon_loop"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "ribbon_loop"
+      }
+    ],
+    "Torso": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "jacket_front"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "jacket_back"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "jacket_side"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "jacket_side"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "jacket_top"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "jacket_front"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "jacket_back"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "jacket_side"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "jacket_front"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "jacket_back"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "jacket_side"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 5,
+        "face": "-y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 5,
+        "face": "+y",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 5,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 5,
+        "face": "+x",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 5,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 5,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 6,
+        "face": "-y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 6,
+        "face": "+y",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 6,
+        "face": "-x",
+        "region": "jacket_hem"
+      },
+      {
+        "box": 6,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 6,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 6,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 7,
+        "face": "-y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 7,
+        "face": "+y",
+        "region": "hood"
+      },
+      {
+        "box": 7,
+        "face": "-x",
+        "region": "hood"
+      },
+      {
+        "box": 7,
+        "face": "+x",
+        "region": "hood"
+      },
+      {
+        "box": 7,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 7,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 8,
+        "face": "-y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 8,
+        "face": "+y",
+        "region": "hood"
+      },
+      {
+        "box": 8,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 8,
+        "face": "+x",
+        "region": "hood"
+      },
+      {
+        "box": 8,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 8,
+        "face": "-z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 9,
+        "face": "-y",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 9,
+        "face": "+y",
+        "region": "hood"
+      },
+      {
+        "box": 9,
+        "face": "-x",
+        "region": "hood"
+      },
+      {
+        "box": 9,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 9,
+        "face": "+z",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 9,
+        "face": "-z",
+        "region": "jacket_flat"
+      }
+    ],
+    "Shorts": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "shorts_leg"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "shorts_side"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "shorts_side"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "shorts_side"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "shorts_side"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "shorts_side"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "shorts_side"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "shorts_side"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "shorts_side"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "shorts_side"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "shorts_side"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "shorts_side"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "shorts_side"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "shorts_side"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "shorts_side"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "shorts_side"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "shorts_cuff"
+      },
+      {
+        "box": 5,
+        "face": "-y",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 5,
+        "face": "+y",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 5,
+        "face": "-x",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 5,
+        "face": "+x",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 5,
+        "face": "+z",
+        "region": "shorts_flat"
+      },
+      {
+        "box": 5,
+        "face": "-z",
+        "region": "shorts_flat"
+      }
+    ],
+    "Scarf": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "scarf_wrap_front"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "scarf_wrap_front"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "scarf_wrap_back"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "scarf_wrap_back"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "scarf_wrap_side"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 5,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 5,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 5,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 5,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 5,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 5,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 6,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 6,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 6,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 6,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 6,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 6,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 7,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 7,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 7,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 7,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 7,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 7,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 8,
+        "face": "-y",
+        "region": "scarf_tip"
+      },
+      {
+        "box": 8,
+        "face": "+y",
+        "region": "scarf_tip"
+      },
+      {
+        "box": 8,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 8,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 8,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 8,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 9,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 9,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 9,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 9,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 9,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 9,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 10,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 10,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 10,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 10,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 10,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 10,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 11,
+        "face": "-y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 11,
+        "face": "+y",
+        "region": "scarf_tail"
+      },
+      {
+        "box": 11,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 11,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 11,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 11,
+        "face": "-z",
+        "region": "scarf_dark"
+      },
+      {
+        "box": 12,
+        "face": "-y",
+        "region": "scarf_tip"
+      },
+      {
+        "box": 12,
+        "face": "+y",
+        "region": "scarf_tip"
+      },
+      {
+        "box": 12,
+        "face": "-x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 12,
+        "face": "+x",
+        "region": "scarf_side"
+      },
+      {
+        "box": 12,
+        "face": "+z",
+        "region": "scarf_top"
+      },
+      {
+        "box": 12,
+        "face": "-z",
+        "region": "scarf_dark"
+      }
+    ],
+    "UpperArm_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "sleeve_upper"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "sleeve_upper"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "sleeve_upper"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "sleeve_upper"
+      }
+    ],
+    "UpperArm_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "sleeve_upper"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "sleeve_upper"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "sleeve_upper"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "sleeve_upper"
+      }
+    ],
+    "Forearm_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "cuff"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "hand"
+      }
+    ],
+    "Forearm_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "jacket_flat"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "sleeve_fore"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "cuff"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "cuff"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "hand"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "hand"
+      }
+    ],
+    "Thigh_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "leg_skin"
+      }
+    ],
+    "Thigh_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "leg_skin"
+      }
+    ],
+    "LowerLeg_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "leg_skin"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "shoe"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "shoe_tongue"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "shoe_heel"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "shoe"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "shoe"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "shoe"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "shoe"
+      },
+      {
+        "box": 5,
+        "face": "-y",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "+y",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "-x",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "+x",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "+z",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "-z",
+        "region": "shoe_collar"
+      }
+    ],
+    "LowerLeg_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "leg_skin"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "leg_skin"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "shoe_sole"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "shoe"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "shoe"
+      },
+      {
+        "box": 3,
+        "face": "-y",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "+y",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "-x",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "+x",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "+z",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 3,
+        "face": "-z",
+        "region": "shoe_toe"
+      },
+      {
+        "box": 4,
+        "face": "-y",
+        "region": "shoe_tongue"
+      },
+      {
+        "box": 4,
+        "face": "+y",
+        "region": "shoe_heel"
+      },
+      {
+        "box": 4,
+        "face": "-x",
+        "region": "shoe"
+      },
+      {
+        "box": 4,
+        "face": "+x",
+        "region": "shoe"
+      },
+      {
+        "box": 4,
+        "face": "+z",
+        "region": "shoe"
+      },
+      {
+        "box": 4,
+        "face": "-z",
+        "region": "shoe"
+      },
+      {
+        "box": 5,
+        "face": "-y",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "+y",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "-x",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "+x",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "+z",
+        "region": "shoe_collar"
+      },
+      {
+        "box": 5,
+        "face": "-z",
+        "region": "shoe_collar"
+      }
+    ],
+    "Bandage_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "bandage_strip"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "bandage_strip"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "bandage_strip"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "bandage_strip"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "bandage_strip"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "bandage_strip"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "bandage_pad"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "bandage_pad"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "bandage_pad"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "bandage_pad"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "bandage_pad"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "bandage_pad"
+      }
+    ],
+    "NPC_Head": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_Torso": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_UpperArm_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_Forearm_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_Thigh_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_LowerLeg_L": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_UpperArm_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_Forearm_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_Thigh_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ],
+    "NPC_LowerLeg_R": [
+      {
+        "box": 0,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 0,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 0,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 0,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 0,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 0,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      },
+      {
+        "box": 1,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 1,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 1,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 1,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 1,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 1,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      },
+      {
+        "box": 2,
+        "face": "-y",
+        "region": "uvgrid_-y"
+      },
+      {
+        "box": 2,
+        "face": "+y",
+        "region": "uvgrid_+y"
+      },
+      {
+        "box": 2,
+        "face": "-x",
+        "region": "uvgrid_+x"
+      },
+      {
+        "box": 2,
+        "face": "+x",
+        "region": "uvgrid_-x"
+      },
+      {
+        "box": 2,
+        "face": "+z",
+        "region": "uvgrid_+z"
+      },
+      {
+        "box": 2,
+        "face": "-z",
+        "region": "uvgrid_-z"
+      }
+    ]
+  }
+}

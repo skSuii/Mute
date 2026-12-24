@@ -1,0 +1,35 @@
+Mute（未刊载）· 声音素材来源与授权
+=====================================================================
+本目录下的压缩包是 scripts/build_sound_assets.py 的唯一录音源（全部 CC0 1.0 公有领域，
+可商用、可修改、无需署名；这里仍逐项列出来源备查）。构建脚本把它们解到系统临时目录后再加工，
+不会把原始素材当成 res:// 资源导入游戏。
+
+一、Kenney（https://kenney.nl ，License.txt 随各包附带，均为 CC0 1.0）
+  interface-sounds.zip   https://kenney.nl/assets/interface-sounds
+  impact-sounds.zip      https://kenney.nl/assets/impact-sounds
+  rpg-audio.zip          https://kenney.nl/assets/rpg-audio
+  digital-audio.zip      https://kenney.nl/assets/digital-audio
+  ui-audio.zip           https://kenney.nl/assets/ui-audio
+  用途：电视 13 个音效、进入过场 2、界面 5、桌面小物 8、脚步 8 / 起跳 / 落地（裁剪、变调、滤波、叠加加工）
+
+二、OpenGameArt（https://opengameart.org ，CC0 1.0）
+  oga.zip 内：
+    wind1.wav / wind2.wav   作者 qubodup         https://opengameart.org/content/wind1
+        用途：试玩场夜风 field_air_loop（两段 60 s 风声各取 7 s 拼接成 12 s 单声道环形）
+              + 频道片头 tv_ident_weather 的一层微风底
+    fire.wav                作者 StarNinjas      https://opengameart.org/content/fireplace-sound-loop
+        用途：提灯火焰 lantern_loop（29 s 壁炉录音取 3.0 s 环形无缝）
+    fire-1.wav              作者 Stoner Games    https://opengameart.org/content/fire-crackling
+        用途：lantern_loop 的备用录音（fire.wav 缺失时取 2.0 s）
+
+  music.zip 内（r13 新增：两首配乐改为真实录音音乐）：
+    snowfall_looped.ogg     作者 Kistol          https://opengameart.org/content/snowfall
+        原文件：Snowfall (Looped ver.)_0.ogg（49.5 s，44.1 kHz Vorbis；页面标注 CC0）
+        用途：主界面配乐 bgm_title「雪落桌边」——取 2.0–43.6 s 做 40.0 s 等功率环形交叉淡化循环
+    the_field_of_dreams.mp3 作者 pauliuw         https://opengameart.org/content/the-field-of-dreams
+        原文件：the_field_of_dreams.mp3（84.6 s；页面标注 CC0，标题 The Field Of Dreams）
+        用途：试玩场配乐 bgm_field「梦原夜色」——取 12.0–58.4 s 做 44.0 s 等功率环形交叉淡化循环
+
+三、原创部分
+  无。r13 起全部 42 个 WAV（40 个音效 / 环境循环 + 2 首配乐）都由上述 CC0 录音素材
+  经裁剪、变调、滤波、交叉淡化、叠加加工而成；不再包含自造合成音源。
